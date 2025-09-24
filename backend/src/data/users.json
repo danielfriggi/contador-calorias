@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1749480837809,
+    "username": "daniel",
+    "password": "$2b$08$xqjGXBrKbt0.mNtKPIEl3uwIIVt1xZPpLpo2Riz7RaUi3ozlUcrhu"
+  },
+  {
+    "id": 1749481223794,
+    "username": "daniel2",
+    "password": "$2b$08$LsfX88jioWXpiKoD8rdIa.kw1gX8XBIVjADArY8UqWRIynWvuZjNi"
+  },
+  {
+    "id": 1749481323530,
+    "username": "daniel3",
+    "password": "$2b$10$VXShkmxmcIRzsSfU1V8MH.eZFwjtvLi5eeRw3sdCe/LKRmx7e0L6e"
+  },
+  {
+    "id": 1749486004289,
+    "username": "lucio",
+    "password": "$2b$10$M3S8HL65cai3LQhSCBCXMe8Jn1XlbQjc8acSSmNEKv.DRl1hXVaaS"
+  },
+  {
+    "id": 1749490903465,
+    "username": "teste",
+    "password": "$2b$10$AJpyEtdGHbcRneBqwXfZ8uVxmk2hcAMSKrRm5lUJw3SzgYaN6gA6O"
+  }
+]

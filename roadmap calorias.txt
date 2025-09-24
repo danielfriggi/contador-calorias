@@ -1,0 +1,7 @@
+
+Gráfico ou barra simples com o progresso do dia
+
+Um gráfico/barra mostra o quanto ainda pode consumir
+
+export csv
+publicar app
